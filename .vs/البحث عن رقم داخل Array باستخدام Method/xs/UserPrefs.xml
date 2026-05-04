@@ -1,0 +1,25 @@
+﻿<Properties StartupConfiguration="{5F672751-0621-4E36-B0FD-7E74F80F654E}|Default">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.البحث_220عن_220رقم_220داخل_220Array_220باستخدام_220Method PreferredExecutionTarget="MonoDevelop.Default" FirstBuild="True" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="البحث عن رقم داخل Array باستخدام Method/Program.cs">
+    <Files>
+      <File FileName="البحث عن رقم داخل Array باستخدام Method/Program.cs" Line="31" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="البحث عن رقم داخل Array باستخدام Method" expanded="True">
+            <Node name="البحث عن رقم داخل Array باستخدام Method" expanded="True">
+              <Node name="Program.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>

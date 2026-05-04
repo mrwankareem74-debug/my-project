@@ -1,0 +1,11 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = البحث_عن_رقم_داخل_Array_باستخدام_Method
+build_property.ProjectDir = /Users/mrwankareem/Projects/البحث عن رقم داخل Array باستخدام Method/البحث عن رقم داخل Array باستخدام Method/
